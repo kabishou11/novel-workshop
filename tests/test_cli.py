@@ -5,6 +5,7 @@
 
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -221,6 +222,24 @@ class DemoCase(unittest.TestCase):
         self.assertIn("不能直接锁定", out)
         self.assertIn("已退回第 2 章重写", out)
         self.assertIn("第 2 章   已锁定", out)
+
+    def test_temp_copy_is_cleaned_unless_kept(self):
+        def copy_dir(output):
+            for line in output.splitlines():
+                if line.startswith("已把示例书复制到："):
+                    return Path(line.split("：", 1)[1].strip())
+            raise AssertionError("输出里没有副本目录")
+
+        code, out, err = run_cli("demo")
+        self.assertEqual(code, 0, err)
+        self.assertFalse(copy_dir(out).exists())
+        self.assertIn("临时副本已清理", out)
+        code, out, err = run_cli("demo", "--keep")
+        self.assertEqual(code, 0, err)
+        kept = copy_dir(out)
+        self.assertTrue((kept / "sample-book" / "state.json").exists())
+        self.assertIn("演示副本保留在", out)
+        shutil.rmtree(kept)
 
     def test_existing_workdir_is_refused(self):
         with tempfile.TemporaryDirectory() as tmp:

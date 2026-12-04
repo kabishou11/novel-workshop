@@ -8,6 +8,9 @@
   两轮用尽后带着问题清单进入待审；锁定被拒；作者退回、恢复大纲后重跑通过，再锁定。
 
 每一步的退出码都按预期核对，不符即报错。结尾给出回执：各章状态与正文摘要值。
+
+不带 ``workdir`` 时，副本放在临时目录里，演示成功后即清理；中途失败时保留，便于排查。
+想留下产物，用 ``--workdir`` 指定目录，或加 ``keep=True``。
 """
 
 from __future__ import annotations
@@ -68,11 +71,22 @@ def _round_summary(report: Dict[str, Any]) -> List[str]:
     return lines
 
 
-def run_demo(workdir: Optional[str] = None, scenario: str = "accept", json_only: bool = False) -> Dict[str, Any]:
+def run_demo(
+    workdir: Optional[str] = None, scenario: str = "accept", json_only: bool = False, keep: bool = False
+) -> Dict[str, Any]:
     if scenario not in SCENARIOS:
         raise WorkshopError(f"未知演示场景：{scenario}；可选 {'、'.join(SCENARIOS)}")
     created = workdir is None
     root = Path(tempfile.mkdtemp(prefix="novel-workshop-demo-")) if created else Path(workdir)
+    try:
+        return _run(root, created, scenario, json_only, keep)
+    except Exception:
+        if created:
+            print(f"演示中途失败，副本保留在：{root}", file=sys.stderr)
+        raise
+
+
+def _run(root: Path, created: bool, scenario: str, json_only: bool, keep: bool) -> Dict[str, Any]:
     root.mkdir(parents=True, exist_ok=True)
     book_dir = root / "sample-book"
     if book_dir.exists():
@@ -156,6 +170,11 @@ def run_demo(workdir: Optional[str] = None, scenario: str = "accept", json_only:
         "digest": combined.hexdigest(),
         "transcript": sink.getvalue(),
     }
+    if created and not keep:
+        shutil.rmtree(root, ignore_errors=True)
+        receipt["cleaned_up"] = True
+    else:
+        receipt["cleaned_up"] = False
     if json_only:
         print(json.dumps({k: v for k, v in receipt.items() if k != "transcript"}, ensure_ascii=False, indent=2))
     else:
@@ -164,4 +183,6 @@ def run_demo(workdir: Optional[str] = None, scenario: str = "accept", json_only:
             stream.write(f"  {pad('第 ' + number + ' 章', 10)}{pad(info['state_label'], 10)}摘要值 {info['sha256'][:16]}…\n")
         stream.write(f"  汇总摘要值 {receipt['digest']}\n")
         stream.write("演示结束：每一步的退出码都与预期一致。\n")
+        stream.write("临时副本已清理；想保留演示产物，请加 --keep 或用 --workdir 指定目录。\n" if receipt["cleaned_up"]
+                     else f"演示副本保留在：{root}\n")
     return receipt

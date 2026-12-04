@@ -374,7 +374,7 @@ def cmd_doctor(args: argparse.Namespace) -> int:
 def cmd_demo(args: argparse.Namespace) -> int:
     from .demo import run_demo  # 延迟导入：demo 要调用本模块的 main
 
-    receipt = run_demo(args.workdir, args.scenario, json_only=args.json)
+    receipt = run_demo(args.workdir, args.scenario, json_only=args.json, keep=args.keep)
     return EXIT_OK if receipt["ok"] else EXIT_ERROR
 
 
@@ -469,7 +469,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.set_defaults(func=cmd_doctor)
 
     p = sub.add_parser("demo", help="在示例书的临时副本上演示一章攻防、人工确认与锁定")
-    p.add_argument("--workdir", default=None, help="演示目录（默认新建临时目录）")
+    p.add_argument("--workdir", default=None, help="演示目录（默认新建临时目录，成功后清理）")
+    p.add_argument("--keep", action="store_true", help="演示成功后保留临时副本")
     p.add_argument("--scenario", choices=("accept", "escalate"), default="accept",
                    help="accept：修订后通过；escalate：轮次用尽后带问题清单进入待审，再退回修订")
     p.add_argument("--json", action="store_true", help="只输出演示回执")

@@ -50,7 +50,8 @@ novel-workshop doctor
 novel-workshop demo
 ```
 
-`doctor` 报告环境里什么可用；`demo` 把示例书复制到临时目录，走一遍一章攻防、确认与锁定，并核对每一步的退出码。
+`doctor` 报告环境里什么可用；`demo` 把示例书复制到临时目录，走一遍一章攻防、确认与锁定，并核对每一步的退出码
+（成功后清理副本；想保留产物，加 `--keep` 或用 `--workdir` 指定目录）。
 不想安装也可以直接从源码运行：把下文的 `novel-workshop` 换成 `PYTHONPATH=src python3 -m novel_workshop`。
 
 ## 写一章
