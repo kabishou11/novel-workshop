@@ -10,14 +10,15 @@ permissions:
 
 jobs:
   selftest:
-    runs-on: ubuntu-latest
+    # 固定到 24.04：Python 3.9 的预编译包止于 24.04，ubuntu-latest（26.04）上装不了 3.9
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
         python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
       - name: Self-test

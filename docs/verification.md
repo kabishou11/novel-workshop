@@ -44,6 +44,7 @@ novel-workshop 自测  Python 3.9.6
 
 推送之后，仓库的 selftest 工作流会在 Linux 上对同样的五个版本再跑一次 `python scripts/selftest.py`；
 结果以仓库 Actions 页面的记录为准，本文不预先声明。
+工作流把 runner 固定在 `ubuntu-24.04`：Python 3.9 的预编译包止于 24.04，在 `ubuntu-latest`（现在是 26.04）上装不了 3.9。
 
 ## 2. 测试集
 
