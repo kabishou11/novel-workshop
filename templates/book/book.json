@@ -1,0 +1,57 @@
+{
+  "title": "（书名）",
+  "genre": null,
+  "protagonist": "（主角姓名）",
+  "aliases": [],
+  "chapter": {
+    "min_chars": 2000,
+    "count_method": "visible",
+    "max_rounds": 2
+  },
+  "context": {
+    "ending_chars": 600,
+    "excerpt_limit": 2400
+  },
+  "checks": {
+    "banned_words": [
+      "不由得",
+      "顿时",
+      "瞬间",
+      "竟然",
+      "恍若",
+      "仿佛",
+      "似乎",
+      "嘴角勾起",
+      "眼中闪过",
+      "一抹",
+      "一丝",
+      "难以言喻",
+      "无法形容",
+      "不知道过了多久",
+      "空气中弥漫",
+      "死一般的寂静"
+    ],
+    "banned_words_are_regex": false,
+    "opening_window_chars": 120,
+    "opening_strict": true,
+    "max_paragraph_chars": 400,
+    "number_check": "warning",
+    "unregistered_place": "warning",
+    "repeated_ngram_chars": 8,
+    "repeated_ngram_max": 3
+  },
+  "_notes": {
+    "genre": "体裁技能：填 skills/ 下的目录名（现有 xuanhuan、xianxia），或 null 表示不用。",
+    "protagonist": "主角姓名。开篇校验要求正文前 opening_window_chars 字内出现主角或 aliases 里的别名。",
+    "chapter.min_chars": "单章字数下限。2000 只是一个常见的保守值，请按你的发布平台与写作习惯设定；演示或短篇可以调低。",
+    "chapter.count_method": "字数口径：visible 数非空白字符（标点计入）；cjk 只数汉字。",
+    "chapter.max_rounds": "单章攻防的轮次上限，1 到 5。建议 2 到 3；用完之后带着未决问题进入待审，由作者裁决。",
+    "context.ending_chars": "动笔前最后读上一章结尾原文的字数。",
+    "context.excerpt_limit": "读者已知与角色知识、世界观两本账放进上下文时，各自最多截取的字数。",
+    "checks.banned_words": "禁忌词表，可增删。上面是一份起步词表，不是标准；请按你的文风审稿规范改写。",
+    "checks.banned_words_are_regex": "为 true 时，词表里的每一项按正则表达式处理。",
+    "checks.opening_strict": "为 true 时开篇没有跟随主角记阻断；为 false 时只记提醒。",
+    "checks.number_check": "正文出现没有登记过的数量时：off 不查，warning 提醒，blocking 阻断。登记处是章节大纲的「数字事实」。",
+    "checks.unregistered_place": "章节大纲的地点没有登记在地名登记表时：off、warning 或 blocking。"
+  }
+}

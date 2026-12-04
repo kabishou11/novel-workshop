@@ -1,0 +1,47 @@
+{
+  "title": "示例书（非正典）",
+  "genre": "xianxia",
+  "protagonist": "陆青禾",
+  "aliases": [],
+  "chapter": {
+    "min_chars": 150,
+    "count_method": "visible",
+    "max_rounds": 2
+  },
+  "context": {
+    "ending_chars": 600,
+    "excerpt_limit": 2400
+  },
+  "checks": {
+    "banned_words": [
+      "不由得",
+      "顿时",
+      "瞬间",
+      "竟然",
+      "恍若",
+      "仿佛",
+      "似乎",
+      "嘴角勾起",
+      "眼中闪过",
+      "一抹",
+      "一丝",
+      "难以言喻",
+      "无法形容",
+      "不知道过了多久",
+      "空气中弥漫",
+      "死一般的寂静"
+    ],
+    "banned_words_are_regex": false,
+    "opening_window_chars": 120,
+    "opening_strict": true,
+    "max_paragraph_chars": 400,
+    "number_check": "warning",
+    "unregistered_place": "warning",
+    "repeated_ngram_chars": 8,
+    "repeated_ngram_max": 3
+  },
+  "_notes": {
+    "warning": "示例书：全部人名、地名与情节均为示例，非正典。",
+    "chapter.min_chars": "注意：150 字只是为了让演示尽快跑完而设的玩具级下限。正式书请勿沿用；长篇单章通常在 2000 字以上。"
+  }
+}

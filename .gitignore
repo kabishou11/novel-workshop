@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest-cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+
+# 书目录里由工具生成的产物。示例书在仓库里只有大纲、账本与配置；
+# 这里只忽略 examples/ 直接下一层的书目录，不碰 outline/chapters/（那是章节大纲）
+examples/*/state.json
+examples/*/chapters/
+examples/*/drafts/
+examples/*/正文.md

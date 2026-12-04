@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-workshop"
+version = "0.1.0"
+description = "多智能体中文小说产出工坊：逐章确认、攻防校验与账本状态机"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Zhu Lei", email = "woicyou@gmail.com" }]
+keywords = ["chinese-novel", "writing-workflow", "ledger", "multi-agent", "chapter-state-machine"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Chinese (Simplified)",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+novel-workshop = "novel_workshop.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kabishou11/novel-workshop"
+Issues = "https://github.com/kabishou11/novel-workshop/issues"
+
+# 运行时不依赖任何第三方包。templates/、skills/、examples/、adapters/ 是仓库根目录下的
+# 数据目录，打包时映射进包内的 novel_workshop/data/；从源码运行时则直接读仓库根目录。
+[tool.setuptools]
+packages = [
+  "novel_workshop",
+  "novel_workshop.agents",
+  "novel_workshop.checks",
+  "novel_workshop.data.templates",
+  "novel_workshop.data.skills",
+  "novel_workshop.data.examples",
+  "novel_workshop.data.adapters",
+]
+
+[tool.setuptools.package-dir]
+"" = "src"
+"novel_workshop.data.templates" = "templates"
+"novel_workshop.data.skills" = "skills"
+"novel_workshop.data.examples" = "examples"
+"novel_workshop.data.adapters" = "adapters"
+
+[tool.setuptools.package-data]
+"novel_workshop.data.templates" = ["**/*.md", "**/*.json"]
+"novel_workshop.data.skills" = ["**/*.md"]
+"novel_workshop.data.examples" = ["**/*.md", "**/*.json"]
+"novel_workshop.data.adapters" = ["**/*.md", "**/*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
