@@ -1,0 +1,12 @@
+{"key":"rule.no-people","at":0,"kind":"rule","text":"契能约束物件与进出权，不能使活人成为物件。","visibility":"public","who":[],"tags":["规则","钥匙"],"source":{"path":"canon.md","quote":"契只管物件归属与进出权，不改变记忆、时间或人身。"}}
+{"key":"rule.claim","at":0,"kind":"rule","text":"认领须有契、使用痕迹或公开裁定。扣押不是判所有权。","visibility":"public","who":[],"tags":["真契","争议"],"source":{"path":"canon.md","quote":"临时扣件只延缓交割，不授予所有权。"}}
+{"key":"rule.shared","at":0,"kind":"rule","text":"共同门廊涉及多个签署主体，某户不能合法代签其他份额。","visibility":"public","who":[],"tags":["门槛","门廊"],"source":{"path":"canon.md","quote":"契约只能依法转移签署人有权转移的份额。"}}
+{"key":"voice.zh","at":0,"kind":"voice","text":"限知贴周砚，写行动与实物，不替人物讲立意。","visibility":"public","who":[],"tags":["周砚"],"source":{"path":"canon.md","quote":"叙事限知，以周砚为主。"}}
+{"key":"plan.origin","at":0,"kind":"event","text":"拓城会换册是作者层假设，不进入作者以外的上下文。","visibility":"author","who":[],"tags":["真契"],"source":{"path":"canon.md","quote":"拓城会把共同设施的代管册换成了出让册。"}}
+{"key":"state.fee","at":1,"kind":"state","text":"周砚由半个月工钱申请扣门；葛管事说另垫半个月。若没有说法，周砚偿还。","visibility":"public","who":[],"tags":["半月工钱","葛管事"],"source":{"path":"chapters/001.md","quote":"我出半个月。明日若没个说法，你赔我。"}}
+{"key":"know.signature","at":1,"kind":"knowledge","text":"周砚从指腹缺角识出周杏手印；不能凭这一个印断言整纸范围。","visibility":"pov","who":["周砚"],"tags":["真契","周杏"],"source":{"path":"chapters/001.md","quote":"周杏的拇指让磨盘压过，缺了一点指腹。"}}
+{"key":"state.door","at":1,"kind":"state","text":"门从河里被捞起并系在河阶铁桩，能隔缝送饭。有能与周杏手印对上的薄纸。","visibility":"public","who":[],"tags":["门槛","周杏"],"source":{"path":"chapters/001.md","quote":"把门的下沿拴到河阶的铁桩上。"}}
+{"key":"state.crowd","at":1,"kind":"state","text":"周杏身边九个人，其中两个孩子。不能与九户混用。","visibility":"public","who":[],"tags":["周杏","九人"],"source":{"path":"chapters/001.md","quote":"我这儿九个。小孩两个。"}}
+{"key":"hook.home","at":1,"kind":"hook","text":"孩子不知道母亲回家从哪儿进；应留有可兑现的出口线。","visibility":"public","who":[],"tags":["回家","出口"],"due":2,"source":{"path":"chapters/001.md","quote":"我娘下工了。她回来得从哪儿进啊？"}}
+{"key":"state.medicine","at":1,"kind":"state","text":"刘婆婆已在喝药。后续争议是药箱归属与下一剂，不是此前无药。","visibility":"public","who":[],"tags":["药箱","刘婆婆"],"source":{"path":"chapters/001.md","quote":"刘婆婆在喝药。"}}
+{"key":"state.longkey","at":1,"kind":"state","text":"债主的来人带来一把长齿钥匙；不是周砚熟悉的家门钥匙。","visibility":"public","who":[],"tags":["钥匙","真契"],"source":{"path":"chapters/001.md","quote":"从来没见过这么长的钥匙。"}}
