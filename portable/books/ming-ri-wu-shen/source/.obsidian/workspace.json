@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "b96ebf79a599d4b7",
+    "type": "split",
+    "children": [
+      {
+        "id": "50a139febb49e3a0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b7db4b361a258cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_章节摘要与场景索引/第042章_开锅_摘要.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "第042章_开锅_摘要"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c528533d80a7a58d",
+    "type": "split",
+    "children": [
+      {
+        "id": "488c389954ebcde9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c75e7df8bc2dda30",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "db95ce0f1334f0b7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "296b09566d358546",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e6ab8bba6ff42894",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb7b3b5544ca6572",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5c6a8b1f9c6d380",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "10_章节摘要与场景索引/第042章_开锅_摘要.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "ae30f70b27b548d9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "10_章节摘要与场景索引/第042章_开锅_摘要.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b963c61fd10b384f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "855af6a1f0be3a46",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "25da4fc1bbd87a08",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "10_章节摘要与场景索引/第042章_开锅_摘要.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "3b7db4b361a258cf",
+  "lastOpenFiles": [
+    "10_章节摘要与场景索引/第009章_五两银子_摘要.md",
+    "12_近期续写交接包.md",
+    "10_章节摘要与场景索引/第039章_过午的纸_摘要.md",
+    "08_分卷和小篇细纲/卷08_明日无神.md",
+    "09_正式正文/第033章_东巷封摊.md",
+    "10_章节摘要与场景索引/第015章_不信之人_摘要.md",
+    "10_章节摘要与场景索引/第023章_人声如潮_摘要.md",
+    "10_章节摘要与场景索引/第027章_祭火_摘要.md",
+    "10_章节摘要与场景索引/第018章_县衙之门_摘要.md",
+    "11_物品经济伤病状态.md",
+    "10_章节摘要与场景索引/第019章_城隍显灵_摘要.md",
+    "10_章节摘要与场景索引/第021章_错了一页_摘要.md",
+    "08_分卷和小篇细纲/卷07_我亦是旧神.md",
+    "09_正式正文/第010章_不在册上.md",
+    "09_正式正文/第007章_湿鞋.md",
+    "10_章节摘要与场景索引/第013章_夜渡_摘要.md",
+    "08_分卷和小篇细纲/卷05_万古皆为局.md",
+    "10_章节摘要与场景索引/第025章_城门未开_摘要.md",
+    "09_正式正文/第009章_五两银子.md",
+    "09_正式正文/第028章_午时已至.md",
+    "09_正式正文/第012章_午时.md",
+    "09_正式正文/第020章_明日之前.md",
+    "09_正式正文/第031章_谁毁了祭.md",
+    "10_章节摘要与场景索引/第006章_何人登仙_摘要.md",
+    "10_章节摘要与场景索引/第001章_棺中人_摘要.md",
+    "10_章节摘要与场景索引/第033章_东巷封摊_摘要.md"
+  ]
+}
